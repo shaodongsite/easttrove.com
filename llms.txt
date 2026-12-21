@@ -1,0 +1,63 @@
+# EastTrove
+
+> EastTrove is a small shop in Orlando, Florida, USA, selling amateur radios and test gear sourced from China. It carries radios from Xiegu, AnyTone and Radioddity, NanoVNA and tinySA analyzers bought only from the designers' official channels, UNI-T meters, and station accessories. Every unit is bench-tested in Orlando before it ships. EastTrove is an independent retailer, not an authorized dealer of any manufacturer; products are covered by EastTrove's own 12-month store warranty.
+
+## How buying works — reservation lists
+
+EastTrove sells in batches, by reservation list. There is no checkout on the site yet.
+
+- Each product shows a goal (a number of reservations). Joining a list takes your name, email and the product you want. **No payment now — this is an interest list, not an order.**
+- When the goal is reached, EastTrove ships a batch from China to the US, bench-tests it, and emails everyone on the list. You pay only when the item is in the US, and it goes out right after payment.
+- If the goal is not reached, the list closes and nothing is charged.
+- Join the list: https://easttrove.com/contact.html — or email sales@easttrove.com.
+- Some items also appear in EastTrove's eBay listings as they come in.
+
+## Radios — https://easttrove.com/radios/
+
+Every model is listed with the FCC ID printed on the unit and its grant type. Transmitting requires the license for the service.
+
+- **Xiegu G90** — HF transceiver, 20 W. FCC ID 2ANLH-G90 / 2BGMW-G90 (Part 15B). Amateur license required to transmit. Goal: 10 reservations.
+- **Xiegu X6100** — HF + 50 MHz portable, 10 W. FCC ID 2ANLH-X6100 (Part 15B). Goal: 10.
+- **AnyTone AT-D878UV II Plus** — dual-band DMR handheld. FCC ID T4KD878UVII (Part 90 transmit grant). Goal: 10.
+- **Radioddity DB25-D** — DMR mobile, 20 W. FCC ID 2AN62-DB25D (Part 90). Goal: 10.
+- **Radioddity GD-88** — dual-band DMR handheld. FCC ID 2AN62-GD88 (Part 90). Goal: 10.
+- **Radioddity DB20-G** — GMRS mobile, 20 W. FCC ID 2AN62-DB20G (Part 95E). GMRS license required ($35, 10 years, no exam). Goal: 10.
+
+## Test gear — https://easttrove.com/test-gear/
+
+- **NanoVNA-H4** — vector network analyzer to 1.5 GHz, Hugen design via Zeenko's official channel. Goal: 50 reservations.
+- **NanoVNA-F V2** — vector network analyzer, 50 kHz–3 GHz, BH5HNU design, official channel. Goal: 50.
+- **tinySA Ultra ZS-406** — spectrum analyzer, 100 kHz–5.3 GHz, made by Zeenko; also offered bundled with a 50 W attenuator. Goal: 50.
+- **UNI-T UT61E+** — 22,000-count digital multimeter. (The older UT61E is a different meter.) Goal: 50.
+- **UNI-T UT210E** — mini clamp meter; 2 A range with 1 mA resolution for small DC currents. Goal: 50.
+- Oscilloscopes (Rigol DHO802, Siglent SDS804X HD) are planned for a later batch once proper supply channels are arranged; they are not yet listed for reservation.
+
+Note on clones: NanoVNA and tinySA are open hardware; low-grade clones with recycled RF parts are common. EastTrove buys only from the channels the designers name, and calibration-checks every unit.
+
+## Accessories — https://easttrove.com/accessories/
+
+All accessory goals: 100 reservations.
+
+- **Surecom SW-102** — SWR/power meter for analog radios (does not read DMR correctly); UV and HF versions differ; also bundled with a 100 W dummy load.
+- **ABBREE 42.5-inch folding antenna** — separate dual-band and GMRS versions.
+- **ABBREE AR-771** — 15.3-inch whip; comes in SMA-Female and SMA-Male — check your radio's connector.
+- **13.8 V / 30 A switching power supply** — 110 V input version only; samples load-tested for noise and heat.
+- **Xiegu CE-19** — data/expansion interface for the G90 and X5105.
+- **Coax assemblies RG8X / RG58 with PL-259** — 25 ft and 50 ft; conductor material (solid copper vs. copper-clad aluminum) is stated on every batch.
+
+## Guides — https://easttrove.com/learn/
+
+- NanoVNA basics — what S11/S21 mean, SOLT calibration, setting the sweep range, first SWR and coax-loss measurements: https://easttrove.com/learn/nanovna-basics.html
+- The GMRS license, explained — $35, 10 years, no exam, covers immediate family; how to apply via FCC CORES and ULS: https://easttrove.com/learn/gmrs-license.html
+
+## Policies
+
+- Shipping: from Orlando, FL, within the US only; tracking on every parcel; items ship right after payment (payment happens only once the item is in the US). https://easttrove.com/shipping.html
+- Returns: 30 days for defects and our errors (return shipping on us); unused changed-mind returns within 30 days at buyer's shipping cost. Serial numbers are logged for every unit shipped. https://easttrove.com/returns.html
+- Warranty: 12-month **store** warranty from EastTrove — expressly not a manufacturer warranty. Excludes misuse and unauthorized modification, including altering a radio to transmit outside its certified configuration. https://easttrove.com/warranty.html
+
+## Contact
+
+- Email: sales@easttrove.com (orders, products, joining a list), suggest@easttrove.com (suggestions)
+- Location: Orlando, Florida, USA
+- About: https://easttrove.com/about.html

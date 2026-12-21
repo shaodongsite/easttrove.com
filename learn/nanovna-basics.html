@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NanoVNA Basics: Your First Antenna Measurements | EastTrove</title>
+<meta name="description" content="What a NanoVNA measures, why calibration comes first, and how to make your first SWR and coax checks: S11 and S21, the calibration kit, setting the frequency range, and reading return loss.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314514e'/%3E%3Cg fill='none' stroke='white' stroke-width='5' stroke-linecap='round'%3E%3Cpath d='M20 40a12 12 0 0 1 0-16'/%3E%3Cpath d='M28 46a20 20 0 0 1 0-28'/%3E%3C/g%3E%3Ccircle cx='38' cy='32' r='4' fill='white'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,700;1,400;1,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="EastTrove">
+<meta property="og:title" content="NanoVNA Basics: Your First Antenna Measurements">
+<meta property="og:description" content="What a NanoVNA measures, why calibration comes first, and how to make your first SWR and coax checks.">
+<meta property="og:url" content="https://easttrove.com/learn/nanovna-basics.html">
+<meta name="twitter:card" content="summary">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="/"><span class="bk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7.5 16.5a6 6 0 0 1 0-9"/><path d="M11 19a10.5 10.5 0 0 1 0-14"/><circle cx="15.5" cy="12" r="1.6" fill="currentColor" stroke="none"/></svg></span><span><b>EastTrove</b><small>Radios &amp; test gear</small></span></a>
+  <nav class="main"><a href="/">Home</a><a href="/radios/">Radios</a><a href="/test-gear/">Test Gear</a><a href="/accessories/">Accessories</a><a href="/learn/" class="on">Learn</a><a href="/about.html">About</a><a href="/contact.html">Contact</a></nav>
+</div></header>
+<main>
+
+<section class="page-hero"><div class="wrap">
+  <span class="eyebrow">Learn · Test gear</span>
+  <h1>NanoVNA basics: your first antenna measurements</h1>
+  <p>The NanoVNA puts a real vector network analyzer in your shirt pocket. This guide covers the four things that decide whether its readings mean anything: what it measures, calibration, the frequency range, and how to read an antenna sweep.</p>
+</div></section>
+
+<section class="content"><div class="wrap"><div class="prose">
+  <h2>What it actually measures</h2>
+  <p>A network analyzer sends a small RF signal out of its port and listens to what comes back. On the NanoVNA's two ports you will meet two measurements:</p>
+  <ul>
+    <li><b>S11</b> — what bounces back from port 1. Connect an antenna here and S11 tells you how well it is matched: from it the NanoVNA derives SWR, return loss and impedance.</li>
+    <li><b>S21</b> — what passes through from port 1 to port 2. Connect a filter or a length of coax between the ports and S21 shows its loss across frequency.</li>
+  </ul>
+  <p>That is most of what a hobby bench needs: Is my antenna resonant where I think it is? How much signal is this coax eating? Does this filter pass what it should and block what it shouldn't?</p>
+
+  <h2>Calibration comes first — every time</h2>
+  <p>An uncalibrated NanoVNA is a random-number generator with a nice screen. The unit ships with a small kit: a short, an open, a 50-ohm load, and a through connector. The routine (often called SOLT) takes two minutes:</p>
+  <ol>
+    <li>Set the frequency range you are about to measure (next section) — calibration is only valid for the range and settings you calibrate in.</li>
+    <li>Open the calibration menu and step through it: connect the open, the short, and the load to port 1 in turn, pressing the matching button each time.</li>
+    <li>For the through step, join port 1 to port 2 with the supplied cable and the through connector.</li>
+    <li>Save the result into one of the unit's save slots, and recalibrate when you change range, cables, or adapters.</li>
+  </ol>
+  <p>One habit matters more than any other: calibrate with the same adapters and jumper cables you will measure with, attached the same way. Every connector between the port and the device under test is part of the measurement.</p>
+
+  <h2>Set a sensible frequency range</h2>
+  <p>The NanoVNA sweeps a fixed number of points (101 on most models) across the range you set. A wide range means wide spacing between points, and a narrow antenna dip can fall between two points and nearly disappear. Sweeping 1–500 MHz to look at a 2-meter antenna is the classic beginner mistake. Instead:</p>
+  <ul>
+    <li>For a first look at an HF antenna, sweep a little wider than the band — say 1–30 MHz.</li>
+    <li>Then zoom into the band you care about (for example 13.8–14.6 MHz for 20 meters) and recalibrate for that range.</li>
+    <li>Use the markers to read the exact frequency of the SWR minimum and the bandwidth where SWR stays under 2:1.</li>
+  </ul>
+
+  <h2>Your first two measurements</h2>
+  <p><b>Antenna SWR.</b> Connect the antenna (or its feedline) to port 1, display the SWR trace, and find the dip. The lowest point is where the antenna is resonant; the marker readout gives you the SWR and impedance there. If the dip sits below your band, the antenna is electrically long; above the band, it is short. Adjust in small steps and re-sweep.</p>
+  <p><b>Coax loss.</b> Two quick ways: connect one end of the coax to port 1 with the far end open, and read the return-loss trace — or put the coax between port 1 and port 2 and read S21 loss directly at your operating frequency. Either way you will learn something most hams never check: an old or water-damaged run of coax can quietly eat half your power before it reaches the antenna.</p>
+
+  <h2>Reading the numbers without fooling yourself</h2>
+  <ul>
+    <li><b>Return loss and SWR are the same fact twice.</b> 14 dB of return loss is roughly 1.5:1 SWR; 20 dB is about 1.2:1. Use whichever display you find clearer.</li>
+    <li><b>A perfect 1.0:1 is not the goal.</b> A dummy load is 1.0:1 and radiates nothing. What you want is a good match at your operating frequencies from an antenna that is actually up and in the clear.</li>
+    <li><b>Your hand is part of the circuit.</b> Holding a small antenna or the NanoVNA itself changes the reading. Set the unit down, keep your hands off during the sweep, and compare like with like.</li>
+    <li><b>Trust, but verify against something known.</b> Measuring the supplied 50-ohm load after calibration should show a deep null. If it doesn't, the calibration — not the antenna — is the problem.</li>
+  </ul>
+  <p>That is genuinely all you need for your first afternoon. The instrument rewards patience: calibrate carefully, sweep narrow, change one thing at a time.</p>
+  <p class="meta" style="margin-top:26px">The NanoVNA-H4 and NanoVNA-F V2 are on our <a href="/test-gear/">test gear page</a> — genuine units from the designers' official channels, each given a calibration run on our bench before it ships.</p>
+</div></div></section>
+
+</main>
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div class="fb"><b>EastTrove</b><p>A small shop in Orlando, Florida, selling amateur radios and test gear sourced from China — bench-tested one by one before shipping.</p></div>
+    <div><h4>Contact</h4><ul>
+      <li><a href="mailto:sales@easttrove.com">sales@easttrove.com</a></li>
+      <li><a href="mailto:suggest@easttrove.com">suggest@easttrove.com</a></li>
+      <li>Orlando, Florida</li>
+    </ul></div>
+    <div><h4>Information</h4><ul>
+      <li><a href="/shipping.html">Shipping</a></li>
+      <li><a href="/returns.html">Returns</a></li>
+      <li><a href="/warranty.html">Warranty</a></li>
+      <li><a href="/privacy.html">Privacy Policy</a></li>
+      <li><a href="/terms.html">Terms of Service</a></li>
+    </ul></div>
+  </div>
+  <div class="disc">EastTrove is an independent retailer. All brand and model names — including Xiegu, AnyTone, Radioddity, NanoVNA, tinySA, UNI-T, Rigol, Siglent and Surecom — are trademarks of their respective owners. We are not affiliated with, endorsed by, or an authorized dealer of any of these manufacturers; we source genuine products through their official sales channels and stand behind what we sell with our own store warranty.</div>
+  <div class="bottom"><span>© 2026 EastTrove · Orlando, Florida</span><span>easttrove.com</span></div>
+</div></footer>
+</body>
+</html>
